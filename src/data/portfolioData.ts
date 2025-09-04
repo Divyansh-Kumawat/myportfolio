@@ -1,25 +1,26 @@
+import helperLogo from '../assets/Helpernewlogo.jpeg';
 export const personalData = {
-  name: "Alex Johnson",
-  tagline: "Full Stack Developer | Designer | Innovator",
-  bio: "Passionate full stack developer with 5+ years of experience creating innovative web applications. I specialize in React, Node.js, and cloud technologies, with a keen eye for design and user experience. Always eager to tackle complex challenges and learn new technologies.",
-  email: "alex.johnson@email.com",
-  phone: "+1 (555) 123-4567",
-  location: "San Francisco, CA",
-  resumeUrl: "#", // Replace with actual resume URL
+  name: "Divyansh Kumawat",
+  tagline: "Full Stack Developer | AWS Certified | DevOps Enthusiast",
+  bio: "Passionate full stack developer with 3+ years of experience creating innovative web applications. I specialize in React, Node.js, and cloud technologies, DevOps and Computer Networking with a keen eye for design and user experience. Always eager to tackle complex challenges and learn new technologies.",
+  email: "divyanshmcp@gmail.com",
+  phone: "+91 9024858973",
+  location: "India",
+  resumeUrl: "https://drive.google.com/file/d/1QECYOR7G9TgE4kOeJlBLprekNZFnh0V6/view?usp=drive_link", // Replace with actual resume URL
   social: {
-    github: "https://github.com/alexjohnson",
-    linkedin: "https://linkedin.com/in/alexjohnson",
-    twitter: "https://twitter.com/alexjohnson",
+    github: "https://github.com/Divyansh-Kumawat/myportfolio",
+    linkedin: "www.linkedin.com/in/divyansh-kumawat",
+    twitter: "https://x.com/DivyanshMcp",
   }
 };
 
 export const projects = [
   {
     id: 1,
-    title: "E-Commerce Platform",
-    description: "A full-stack e-commerce solution with React, Node.js, and MongoDB. Features include user authentication, payment integration, and admin dashboard.",
-    image: "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
-    tech: ["React", "Node.js", "MongoDB", "Stripe"],
+    title: "Helper - Realtime Service booking App",
+    description: "A full-stack service booking application. Features include user authentication, real-time booking management, Chatting facility and an admin dashboard.",
+    image: helperLogo,
+    tech: ["Express.js", "Socket.io", "MongoDB", "JWT", "React.js", "Multer", "RESTful APIs", "Nodemailer", "Typescript"],
     category: "Web",
     github: "https://github.com/alexjohnson/ecommerce",
     live: "https://ecommerce-demo.com",
@@ -64,7 +65,7 @@ export const skills = [
   { name: "SQL/NoSQL", level: 82 },
   { name: "AWS/Cloud", level: 80 },
   { name: "React Native", level: 78 },
-  { name: "Docker/DevOps", level: 75 },
+  { name: "Docker/DevOps", level: 50 },
 ];
 
 export const experiences = [

@@ -1,4 +1,5 @@
 import React from 'react';
+import profilePhoto from '../assets/photo_2024-01-26_17-27-54.jpg';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Download, Code, Palette, Zap } from 'lucide-react';
@@ -13,18 +14,18 @@ export const About: React.FC = () => {
   const features = [
     {
       icon: Code,
-      title: 'Clean Code',
-      description: 'Writing maintainable, scalable code following best practices and industry standards.',
+      title: 'Clean Coding',
+      description: 'Coding can be done by any CS student but writing clean code is an art that I mastered over my career by following best practices and industry standards.',
     },
     {
       icon: Palette,
-      title: 'Great Design',
-      description: 'Creating beautiful, intuitive user interfaces with attention to detail and user experience.',
+      title: 'SEO optimized Building',
+      description: 'My internship at Best Jaipur let me to understand the importance of SEO in web development and how to implement effective strategies to enhance website visibility and ranking on search engines.',
     },
     {
       icon: Zap,
-      title: 'Fast Performance',
-      description: 'Optimizing applications for speed and efficiency across all devices and platforms.',
+      title: 'Problem Solving',
+      description: 'Problem solving is an essential skill that I develop over my career, enabling me to identify issues, think critically, and implement effective solutions efficiently.',
     },
   ];
 
@@ -53,8 +54,8 @@ export const About: React.FC = () => {
             <div className="relative">
               <div className="w-full max-w-md mx-auto lg:mx-0 aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-blue-100 to-teal-100 dark:from-blue-900/30 dark:to-teal-900/30 p-4">
                 <img
-                  src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=600"
-                  alt="Alex working"
+                  src={profilePhoto}
+                  alt="Profile"
                   className="w-full h-full object-cover rounded-xl"
                 />
               </div>

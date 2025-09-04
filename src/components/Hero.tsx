@@ -1,4 +1,5 @@
 import React from 'react';
+import profilePhoto from '../assets/photo_2024-01-26_17-27-54.jpg';
 import { motion } from 'framer-motion';
 import { ArrowDown, Download, Github, Linkedin, Mail } from 'lucide-react';
 import { personalData } from '../data/portfolioData';
@@ -28,8 +29,8 @@ export const Hero: React.FC = () => {
             >
               <div className="w-full h-full rounded-full overflow-hidden bg-white dark:bg-gray-800">
                 <img
-                  src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400"
-                  alt="Alex Johnson"
+                  src={profilePhoto}
+                  alt="Profile"
                   className="w-full h-full object-cover"
                 />
               </div>

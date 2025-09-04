@@ -55,7 +55,7 @@ export const Header: React.FC<HeaderProps> = ({ isDark, toggleTheme }) => {
             className="text-xl font-bold text-gray-900 dark:text-white"
             whileHover={{ scale: 1.05 }}
           >
-            Alex Johnson
+            Divyansh Kumawat
           </motion.div>
 
           {/* Desktop Navigation */}
